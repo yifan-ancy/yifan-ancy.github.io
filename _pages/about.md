@@ -53,6 +53,23 @@ My previous research spans large multimodal model reasoning, trustworthy AI, and
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
+      <img src='images/SkillBrowser.png' alt="SkillBrowser framework overview" style="width: 250px; height: 140px; object-fit: contain; border-radius: 8px;">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+  SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents
+
+  Jin Ye, **Yifan Jiang**, Lan-Zhe Guo
+
+  [arXiv](https://arxiv.org/abs/2610.23554)
+
+  </div>
+</div>
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
       <!-- <div class="badge">Under Review</div> -->
       <img src='images/Instinct_vs_Reflection.png' alt="Instinct vs Reflection" style="width: 250px; height: 140px; object-fit: cover; border-radius: 8px;">
     </div>
