@@ -116,8 +116,7 @@ h1:before, .anchor:before {
     margin: 1.25rem 0 1.75rem;
 }
 
-.experience-card__logo,
-.publication-thumbnail {
+.experience-card__logo {
     display: grid;
     place-items: center;
     box-sizing: border-box;
@@ -128,14 +127,6 @@ h1:before, .anchor:before {
     border-radius: 0.9rem;
     background-color: #fff;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
-}
-
-.paper-box .publication-thumbnail img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    box-shadow: none;
 }
 
 .experience-card__logo img {
