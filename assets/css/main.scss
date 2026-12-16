@@ -116,15 +116,34 @@ h1:before, .anchor:before {
     margin: 1.25rem 0 1.75rem;
 }
 
-.experience-card__logo {
+.experience-card__logo,
+.publication-thumbnail {
     display: grid;
     place-items: center;
     box-sizing: border-box;
-    aspect-ratio: 3 / 2;
-    padding: 1rem;
     border-radius: 0.9rem;
     background-color: #fff;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
+}
+
+.experience-card__logo {
+    aspect-ratio: 3 / 2;
+    padding: 1rem;
+}
+
+.publication-thumbnail {
+    width: 210px;
+    max-width: 100%;
+    aspect-ratio: 5 / 3;
+    padding: 12px;
+}
+
+.paper-box .publication-thumbnail img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    box-shadow: none;
 }
 
 .experience-card__logo img {

@@ -52,8 +52,8 @@ My previous research spans large multimodal model reasoning, trustworthy AI, and
 
 <div class='paper-box'>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/SkillBrowser.png' alt="SkillBrowser framework overview" style="width: 250px; height: 140px; object-fit: contain; border-radius: 8px;">
+    <div class="publication-thumbnail">
+      <img src='images/SkillBrowser.png' alt="SkillBrowser framework overview">
     </div>
   </div>
   <div class='paper-box-text' markdown="1">
