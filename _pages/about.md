@@ -113,7 +113,39 @@ My previous research experience spans multimodal large model reasoning, trustwor
 # 📖 Educations
 - *2023.09 - Present*, School of Intelligence Science and Technology, Nanjing University.
 
-# 💬 Invited Talks
+# 💬 Experiences
 
+<article class="experience-card">
+  <div class="experience-card__logo experience-card__logo--reasoning">
+    <div class="experience-card__logo-view">
+      <img src="{{ '/images/experience/reasoning-and-learning.png' | relative_url }}" alt="" loading="lazy">
+    </div>
+  </div>
+  <div class="experience-card__details">
+    <h2><a href="https://cs.nju.edu.cn/rl/index_eng.htm">Reasoning and Learning Research Group, Nanjing University</a></h2>
+    <p><strong>Topics</strong> <em>Embodied manipulation and vision–language–action models.</em></p>
+    <p><strong>Research advisor</strong> <a href="https://jayceeshi.github.io/">Prof. Jieqi Shi</a></p>
+  </div>
+</article>
+
+<article class="experience-card">
+  <div class="experience-card__logo">
+    <img src="{{ '/images/experience/lamda.png' | relative_url }}" alt="" loading="lazy">
+  </div>
+  <div class="experience-card__details">
+    <h2><a href="https://www.lamda.nju.edu.cn/">LAMDA Group, Nanjing University (Suzhou Campus)</a></h2>
+    <p><strong>Topics</strong> <em>Machine learning, formal reasoning, and embodied intelligence.</em></p>
+    <p><strong>Research advisor</strong> <a href="https://www.lamda.nju.edu.cn/guolz/">Prof. Lan-Zhe Guo</a></p>
+  </div>
+</article>
 
 # 💻 Internships
+
+<article class="experience-card">
+  <div class="experience-card__logo experience-card__logo--baai">
+    <img src="{{ '/images/experience/baai.png' | relative_url }}" alt="" loading="lazy">
+  </div>
+  <div class="experience-card__details">
+    <h2><a href="https://www.baai.ac.cn/zh-cn/about-us">Beijing Academy of Artificial Intelligence (BAAI)</a></h2>
+  </div>
+</article>

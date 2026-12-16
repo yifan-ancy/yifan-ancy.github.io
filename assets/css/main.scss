@@ -107,3 +107,77 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.experience-card {
+    display: grid;
+    grid-template-columns: minmax(9rem, 30%) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+    margin: 1.25rem 0 1.75rem;
+}
+
+.experience-card__logo {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    aspect-ratio: 3 / 2;
+    padding: 1rem;
+    border-radius: 0.9rem;
+    background-color: #fff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
+}
+
+.experience-card__logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.experience-card__logo-view {
+    width: 100%;
+    overflow: hidden;
+}
+
+.experience-card__logo--reasoning img {
+    // The university crest occupies the left quarter of the official artwork.
+    width: 134%;
+    max-width: none;
+    margin-left: -34%;
+}
+
+.experience-card__logo--baai img {
+    filter: brightness(0);
+}
+
+.experience-card__details h2 {
+    margin: 0 0 0.35rem;
+    padding: 0;
+    border: 0;
+    font-size: 1.12em;
+    line-height: 1.3;
+}
+
+.experience-card__details h2:last-child {
+    margin-bottom: 0;
+}
+
+.experience-card__details p {
+    margin: 0.25rem 0 0;
+    line-height: 1.45;
+}
+
+.experience-card__details strong {
+    margin-right: 0.25em;
+}
+
+@media (max-width: 32rem) {
+    .experience-card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.8rem;
+    }
+
+    .experience-card__logo {
+        width: 100%;
+        max-width: 13rem;
+    }
+}
