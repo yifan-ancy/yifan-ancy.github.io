@@ -170,5 +170,8 @@ My previous research spans large multimodal model reasoning, trustworthy AI, and
   </div>
   <div class="experience-card__details">
     <h2><a href="https://www.baai.ac.cn/zh-cn/about-us">Beijing Academy of Artificial Intelligence (BAAI)</a></h2>
+    <p><strong>Department</strong> <strong>Embodied Systems Research Group</strong></p>
+    <p><strong>Topic</strong> <em>Integration of brain signals into embodied AI.</em></p>
+    <p><strong>Research advisor</strong> Jiawei Yu</p>
   </div>
 </article>

@@ -110,7 +110,7 @@ h1:before, .anchor:before {
 
 .experience-card {
     display: grid;
-    grid-template-columns: minmax(9rem, 30%) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
     gap: 1.5rem;
     align-items: center;
     margin: 1.25rem 0 1.75rem;
@@ -121,21 +121,13 @@ h1:before, .anchor:before {
     display: grid;
     place-items: center;
     box-sizing: border-box;
-    border-radius: 0.9rem;
-    background-color: #fff;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
-}
-
-.experience-card__logo {
-    aspect-ratio: 3 / 2;
-    padding: 1rem;
-}
-
-.publication-thumbnail {
     width: 210px;
     max-width: 100%;
     aspect-ratio: 5 / 3;
     padding: 12px;
+    border-radius: 0.9rem;
+    background-color: #fff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
 }
 
 .paper-box .publication-thumbnail img {
@@ -193,10 +185,5 @@ h1:before, .anchor:before {
     .experience-card {
         grid-template-columns: minmax(0, 1fr);
         gap: 0.8rem;
-    }
-
-    .experience-card__logo {
-        width: 100%;
-        max-width: 13rem;
     }
 }
