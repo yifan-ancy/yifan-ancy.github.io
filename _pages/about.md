@@ -60,7 +60,7 @@ My previous research spans large multimodal model reasoning, trustworthy AI, and
 
   SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents
 
-  Jin Ye, **Yifan Jiang**, Lan-Zhe Guo
+  Jin Ye\*, **Yifan Jiang**\*, Lan-Zhe Guo
 
   [arXiv](https://arxiv.org/abs/2610.23554)
 
