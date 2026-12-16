@@ -17,13 +17,19 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I am Yifan Jiang. I am currently an undergraduate student at the School of Intelligence Science and Technology, Nanjing University (NJU). I am fortunate to conduct research under the mentorship of [Prof. Beibei Wang](https://wangningbei.github.io/), [Prof. Jieqi Shi](https://jayceeshi.github.io/), and [Prof. Wenbin Li](www.liwenbin.cn), while collaborating closely with Yunkai Dang. These inspiring experiences have not only instilled in me a rigorous scientific methodology but also fueled my persistent passion for exploring the frontiers of Artificial Intelligence.
+<!-- Hi, I am Yifan Jiang. I am currently an undergraduate student at the School of Intelligence Science and Technology, Nanjing University (NJU). I am fortunate to conduct research under the mentorship of [Prof. Beibei Wang](https://wangningbei.github.io/), [Prof. Jieqi Shi](https://jayceeshi.github.io/), and [Prof. Wenbin Li](www.liwenbin.cn), while collaborating closely with Yunkai Dang. These inspiring experiences have not only instilled in me a rigorous scientific methodology but also fueled my persistent passion for exploring the frontiers of Artificial Intelligence.
 
 My previous research experience spans multimodal large model reasoning, trustworthy AI, and embodied AI. Currently, my research interests are focused on two primary directions:
 
 **Neuron Reasoning Attribution**: Dedicated to unveiling the internal decision-making mechanisms of large-scale pre-trained models and exploring how individual neurons synergize to process complex logic.
 
 **Embodied AI**: Focusing on developing agents that can perceive their environments and execute complex tasks, aiming to enhance the operational robustness of robots in the dynamic physical world.
+-->
+
+Hi, I’m Yifan Jiang, an undergraduate student in the School of Intelligence Science and Technology at Nanjing University. I will pursue a master’s degree under the supervision of [Prof. Lan-Zhe Guo](https://guolz1996.github.io/), a member of the LAMDA Group led by [Prof. Zhi-Hua Zhou](https://cs.nju.edu.cn/zhouzh/).
+
+My previous research spans large multimodal model reasoning, trustworthy AI, and embodied AI. My current research focuses on **embodied agents and the integration of brain signals into embodied AI**.
+
 
 
 # 🔥 News
@@ -55,7 +61,7 @@ My previous research experience spans multimodal large model reasoning, trustwor
   </div>
   <div class='paper-box-text' markdown="1">
 
-  [Instinct vs. Reflection: Unifying Token and Verbalized Confidence in Multimodal Large Models](https://arxiv.org/abs/2604.17274)
+  Instinct vs. Reflection: Unifying Token and Verbalized Confidence in Multimodal Large Models
 
   Yunkai Dang\*, **Yifan Jiang**\*, Yizhu Jiang, Anqi Chen, Wenbin Li, Yang Gao
 
@@ -73,7 +79,7 @@ My previous research experience spans multimodal large model reasoning, trustwor
   </div>
   <div class='paper-box-text' markdown="1">
 
-  [FUSE-RSVLM: Feature Fusion Vision-Language Model for Remote Sensing](https://arxiv.org/abs/2512.24022)
+  FUSE-RSVLM: Feature Fusion Vision-Language Model for Remote Sensing
 
   Yunkai Dang\*, Donghao Wang\*, Jiacheng Yang, **Yifan Jiang**, Meiyi Zhu, Yuekun Yang, Cong Wang, Qi Fan, Wenbin Li, Yang Gao
 
@@ -91,7 +97,7 @@ My previous research experience spans multimodal large model reasoning, trustwor
   </div>
   <div class='paper-box-text' markdown="1">
 
-  [CLASP: Class-Adaptive Layer Fusion and Dual-Stage Pruning for Multimodal Large Language Models](https://arxiv.org/abs/2604.12767)
+  CLASP: Class-Adaptive Layer Fusion and Dual-Stage Pruning for Multimodal Large Language Models
 
   Yunkai Dang\*, Yizhu Jiang\*, **Yifan Jiang**, Qi Fan, Yinghuan Shi, Wenbin Li, Yang Gao
 
@@ -125,6 +131,8 @@ My previous research experience spans multimodal large model reasoning, trustwor
     <h2><a href="https://cs.nju.edu.cn/rl/index_eng.htm">Reasoning and Learning Research Group, Nanjing University</a></h2>
     <p><strong>Topics</strong> <em>Embodied manipulation and vision–language–action models.</em></p>
     <p><strong>Research advisor</strong> <a href="https://jayceeshi.github.io/">Prof. Jieqi Shi</a></p>
+    <p><strong>Topics</strong> <em>Large multimodal model reasoning and trustworthy AI.</em></p>
+    <p><strong>Research advisor</strong> <a href="https://jayceeshi.github.io/">Prof. Wenbin Li</a></p>
   </div>
 </article>
 
@@ -134,7 +142,7 @@ My previous research experience spans multimodal large model reasoning, trustwor
   </div>
   <div class="experience-card__details">
     <h2><a href="https://www.lamda.nju.edu.cn/">LAMDA Group, Nanjing University (Suzhou Campus)</a></h2>
-    <p><strong>Topics</strong> <em>Machine learning, formal reasoning, and embodied intelligence.</em></p>
+    <p><strong>Topics</strong> <em>LLM Agents and embodied agents.</em></p>
     <p><strong>Research advisor</strong> <a href="https://www.lamda.nju.edu.cn/guolz/">Prof. Lan-Zhe Guo</a></p>
   </div>
 </article>
